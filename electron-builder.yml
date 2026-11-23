@@ -1,0 +1,21 @@
+appId: local.nightsprint.demo
+productName: NightSprint
+electronVersion: 45.5.0
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - '!dist/assets/town04/**/*'
+  - '!dist/assets/track/**/*'
+  - '!dist/assets/textures/**/*'
+  - '!node_modules/**/*'
+mac:
+  category: public.app-category.racing-games
+  identity: '-'
+  target: dir
+win:
+  target: portable
+  artifactName: NightSprint-Windows-x64.exe
+toolsets:
+  nsis: '1.2.1'
