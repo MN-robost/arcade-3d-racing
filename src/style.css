@@ -1,0 +1,9 @@
+body { margin: 0; background: #101829; color: white; font: 18px system-ui; }
+canvas { display: block; width: 100vw; height: 100vh; }
+main { position: absolute; left: 10%; top: 28%; }
+small { color: #7ef5d6; letter-spacing: 3px; }
+h1 { margin: 12px 0 28px; font-size: 52px; }
+button { margin-right: 12px; padding: 12px 24px; border: 0; border-radius: 6px; background: #7ef5d6; font: inherit; cursor: pointer; }
+button:hover { background: white; }
+aside { position: absolute; top: 24px; right: 24px; background: #101829dc; padding: 12px; }
+aside button { margin: 0 0 0 16px; }
