@@ -1,5 +1,6 @@
 const fs = require('node:fs')
-const origin = process.env.NIGHTSPRINT_RELEASE_ORIGIN || require('../electron/service.json').origin
+// An unset value uses the release endpoint. An empty value builds an offline client.
+const origin = process.env.NIGHTSPRINT_RELEASE_ORIGIN ?? require('../electron/service.json').origin
 if (origin && (new URL(origin).protocol !== 'https:' || new URL(origin).origin !== origin))
   throw Error('Expected a bare HTTPS service origin')
 fs.copyFileSync('electron/runtime-package.json', 'dist-electron/package.json')
