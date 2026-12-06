@@ -237,8 +237,8 @@ function ranking(id = track.id, level: string = difficulty.value) {
           <button :aria-pressed="!register" :disabled="busy" @click="register=false;error=''">Вход</button>
           <button :aria-pressed="register" :disabled="busy" @click="register=true;error=''">Регистрация</button>
         </div>
-        <p class="hint" role="status">{{connectionLabel}}</p>
-        <label v-if="connection!=='unconfigured' && connection!=='checking'"><input type="checkbox" v-model="offline" :disabled="busy"> Локальная игра без общего рейтинга</label>
+        <p v-if="connection==='unreachable' || connection==='unconfigured'" class="hint" role="status">{{connectionLabel}}</p>
+        <label class="local-choice" v-if="connection!=='unconfigured' && connection!=='checking'"><input type="checkbox" v-model="offline" :disabled="busy"> Локальная игра без общего рейтинга</label>
         <form @submit.prevent="auth">
           <label>Логин<input v-model="name" autocomplete="username" maxlength="40" required :disabled="busy"></label>
           <label>Пароль<input v-model="password" type="password" :autocomplete="register?'new-password':'current-password'" :minlength="register?8:1" maxlength="256" :placeholder="register?'От 8 символов':undefined" required :disabled="busy"></label>
