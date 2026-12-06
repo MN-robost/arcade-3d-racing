@@ -72,4 +72,3 @@ dist-server/
 /public/assets/garage/*.glb
 /public/assets/textures/
 /src/game/routes/garage.json
-/public/assets/menu/harbor-night.png
